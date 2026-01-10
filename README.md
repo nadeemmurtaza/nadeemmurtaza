@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi there, I'm Dr. Nadeem 👋
+**Medical Doctor (MBBS) turned HealthTech Architect**
 
-<!--
-**nadeemmurtaza/nadeemmurtaza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bridge the gap between **Clinical Medicine** and **Software Engineering**. While most developers guess how a hospital works, I have lived it. I build secure, interoperable, and scalable healthcare solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Technical Arsenal
+* **Core:** Python, JavaScript, TypeScript
+* **Web & SaaS:** Next.js, React, Node.js, Supabase
+* **Mobile:** React Native (iOS & Android)
+* **Healthcare Standards:** HL7 v2/v3, FHIR, Mirth Connect, DICOM
+* **AI & Data:** LLM Integration, Medical AI Agents, RAG Pipelines
+* **Compliance:** HIPAA, GDPR, SOC2 Implementation
+
+---
+
+#### 🔭 Current Focus
+* Building a **Universal Healthcare Platform** to streamline practice management.
+* Developing **AI Agents** for automated patient triage and SOAP note generation.
+* Architecting **Interoperability Pipelines** to connect legacy EMRs with modern apps.
+
+---
+
+#### 💼 Work With Me
+I specialize in solving complex problems for Digital Health Startups and Clinics:
+1.  **Telemedicine Apps** (Video/Chat/Booking)
+2.  **EMR Integrations** (Epic/Cerner/Athena Connectivity)
+3.  **Medical SaaS Development** (From MVP to Scale)
+
+📫 **Connect:** [LinkedIn Profile Link] | [Upwork Profile Link]
+
